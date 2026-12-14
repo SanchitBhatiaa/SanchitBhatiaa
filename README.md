@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B09,45:17251D,100:52685A&height=210&section=header&text=SANCHIT%20BHATIA&fontSize=46&fontColor=E8EEE9&fontAlignY=38&desc=AI%20%2F%20ML%20ENGINEER%20%E2%80%A2%20FULL-STACK%20DEVELOPER&descAlignY=61&descSize=13" width="100%" alt="Sanchit Bhatia" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030605,35:0C1711,70:1C3829,100:718878&height=250&section=header&text=SANCHIT%20BHATIA&fontSize=52&fontColor=F1F5F1&fontAlignY=40&desc=ARTIFICIAL%20INTELLIGENCE%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20ENGINEERING&descAlignY=63&descSize=12&fontFamily=Orbitron&animation=fadeIn" width="100%" alt="Sanchit Bhatia — AI and ML Engineer" />
 
-**AI / ML Engineer · Full-Stack Developer**
+<sub>AI / ML ENGINEER　·　FULL-STACK DEVELOPER</sub>
 
-*Building intelligent applications and thoughtful digital experiences.*
+### I build intelligence into things people can use.
 
-[Portfolio](https://sanchitbhatiaa.github.io/)　·　[GitHub](https://github.com/SanchitBhatiaa)
+[PORTFOLIO](https://sanchitbhatiaa.github.io/)　　[PROJECTS](https://github.com/SanchitBhatiaa?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:718878,50:263D30,100:030605&height=3&section=header" width="72%" alt="" />
 
 </div>
-
----
 
 ## About
 
 I'm an AI/ML-focused engineer interested in building useful intelligent systems and taking them all the way into real applications. I enjoy working across machine learning, information retrieval, backend systems, and frontend development.
 
-- AI/ML: retrieval systems, embeddings, ranking, and LLM-powered applications
-- Full-stack: React, Node.js, Express, and MongoDB
-- Problem solving: Python, data structures, and algorithms
+- **AI / ML:** retrieval systems, embeddings, ranking, and LLM-powered applications
+- **Full-stack:** React, Node.js, Express, and MongoDB
+- **Problem solving:** Python, data structures, and algorithms
 
 ## Featured Projects
 
@@ -55,38 +55,34 @@ A full-stack application for service health monitoring and incident management, 
 
 **AI / ML & DATA**
 
-![Python](https://img.shields.io/badge/Python-17251D?style=flat-square&logo=python&logoColor=D5E4D9)
-![FAISS](https://img.shields.io/badge/FAISS-17251D?style=flat-square&logoColor=D5E4D9)
-![BM25](https://img.shields.io/badge/BM25-17251D?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-17251D?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-17251D?style=flat-square)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-17251D?style=flat-square)
+![Python](https://img.shields.io/badge/Python-101A14?style=flat-square&logo=python&logoColor=D5E4D9)
+![FAISS](https://img.shields.io/badge/FAISS-101A14?style=flat-square&logoColor=D5E4D9)
+![BM25](https://img.shields.io/badge/BM25-101A14?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-101A14?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-101A14?style=flat-square)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-101A14?style=flat-square)
 
 **FULL-STACK DEVELOPMENT**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-17251D?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-17251D?style=flat-square&logo=react&logoColor=9ED8E8)
-![Node.js](https://img.shields.io/badge/Node.js-17251D?style=flat-square&logo=nodedotjs&logoColor=A9D5B1)
-![Express](https://img.shields.io/badge/Express-17251D?style=flat-square&logo=express&logoColor=E8EEE9)
-![FastAPI](https://img.shields.io/badge/FastAPI-17251D?style=flat-square&logo=fastapi&logoColor=8ED5C4)
-![MongoDB](https://img.shields.io/badge/MongoDB-17251D?style=flat-square&logo=mongodb&logoColor=A9D5B1)
-![HTML5](https://img.shields.io/badge/HTML5-17251D?style=flat-square&logo=html5&logoColor=E6A18C)
-![CSS3](https://img.shields.io/badge/CSS3-17251D?style=flat-square&logo=css3&logoColor=9EC4E8)
-![Vite](https://img.shields.io/badge/Vite-17251D?style=flat-square&logo=vite&logoColor=C4B4F2)
+![JavaScript](https://img.shields.io/badge/JavaScript-101A14?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-101A14?style=flat-square&logo=react&logoColor=9ED8E8)
+![Node.js](https://img.shields.io/badge/Node.js-101A14?style=flat-square&logo=nodedotjs&logoColor=A9D5B1)
+![Express](https://img.shields.io/badge/Express-101A14?style=flat-square&logo=express&logoColor=E8EEE9)
+![FastAPI](https://img.shields.io/badge/FastAPI-101A14?style=flat-square&logo=fastapi&logoColor=8ED5C4)
+![MongoDB](https://img.shields.io/badge/MongoDB-101A14?style=flat-square&logo=mongodb&logoColor=A9D5B1)
+![HTML5](https://img.shields.io/badge/HTML5-101A14?style=flat-square&logo=html5&logoColor=E6A18C)
+![CSS3](https://img.shields.io/badge/CSS3-101A14?style=flat-square&logo=css3&logoColor=9EC4E8)
+![Vite](https://img.shields.io/badge/Vite-101A14?style=flat-square&logo=vite&logoColor=C4B4F2)
 
 **TOOLS**
 
-![Git](https://img.shields.io/badge/Git-17251D?style=flat-square&logo=git&logoColor=E6A18C)
-![GitHub](https://img.shields.io/badge/GitHub-17251D?style=flat-square&logo=github&logoColor=E8EEE9)
+![Git](https://img.shields.io/badge/Git-101A14?style=flat-square&logo=git&logoColor=E6A18C)
+![GitHub](https://img.shields.io/badge/GitHub-101A14?style=flat-square&logo=github&logoColor=E8EEE9)
 
 </div>
 
----
-
 <div align="center">
 
-<sub>Always learning. Always building.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B09,45:17251D,100:52685A&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:030605,45:15271C,100:718878&height=90&section=footer" width="100%" alt="" />
 
 </div>
