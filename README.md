@@ -24,7 +24,7 @@ I'm a developer focused on building full-stack applications and exploring how AI
 
 ## Selected work
 
-### [Citrine — Academic Paper Intelligence Platform](https://github.com/SanchitBhatiaa/Academic-Paper-RAG-Assistant)
+### [ScholarNova — Academic Paper Intelligence Platform](https://github.com/SanchitBhatiaa/Academic-Paper-RAG-Assistant)
 A research assistant for academic PDFs that combines dense retrieval, BM25, hybrid ranking, and cross-encoder reranking to produce answers grounded in paper passages and page-level citations.
 
 **Python · FastAPI · FAISS · BM25 · Sentence Transformers**
