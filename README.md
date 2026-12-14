@@ -1,52 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020403,18:07110C,42:10291C,68:315B40,88:15251B,100:050806&height=300&section=header&text=SANCHIT%20BHATIA&fontSize=58&fontColor=EAF4EC&fontAlignY=38&desc=AI%20%2F%20ML%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Sanchit Bhatia cinematic emerald banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020604,25:07140C,55:0B2A16,80:00A83B,100:020604&height=280&section=header&text=SANCHIT%20BHATIA&fontSize=58&fontColor=9CFFB2&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descAlignY=63&descSize=15&fontFamily=Fira%20Code&animation=fadeIn" width="100%" alt="Sanchit Bhatia hacker-style profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=19&duration=2800&pause=850&color=9FC9AA&center=true&vCenter=true&width=760&lines=ENGINEERING+INTELLIGENCE.;BUILDING+BEYOND+THE+INTERFACE.;FROM+MACHINE+LEARNING+TO+FULL-STACK+SYSTEMS." alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2400&pause=700&color=39FF78&center=true&vCenter=true&width=780&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+AI%2FML+SYSTEMS+%7C+FULL-STACK+APPLICATIONS;%3E+BUILD.+LEARN.+ITERATE._" alt="Terminal-style animated introduction" />
 
-### AI / ML ENGINEER　✦　FULL-STACK DEVELOPER
+```bash
+$ whoami
+sanchit_bhatia  |  AI/ML Engineer  |  Full-Stack Developer
 
-<p><em>Turning complex ideas into intelligent, usable software.</em></p>
+$ mission
+Build intelligent systems. Turn ideas into working software.
+```
 
-[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-14251B?style=for-the-badge&logo=googlechrome&logoColor=E6F1E8)](https://sanchitbhatiaa.github.io/)
-[![Repositories](https://img.shields.io/badge/EXPLORE_PROJECTS-14251B?style=for-the-badge&logo=github&logoColor=E6F1E8)](https://github.com/SanchitBhatiaa?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-06140A?style=for-the-badge&logo=googlechrome&logoColor=39FF78)](https://sanchitbhatiaa.github.io/)
+[![GitHub](https://img.shields.io/badge/GITHUB-06140A?style=for-the-badge&logo=github&logoColor=39FF78)](https://github.com/SanchitBhatiaa)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D9B79,50:294A35,100:0A120D&height=4&section=header" width="85%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:00D94F,100:020604&height=3&section=header" width="90%" alt="" />
 
 </div>
 
-## THE ENGINEER
+## `01 // ABOUT`
 
-I'm an **AI/ML-focused engineer** who enjoys building intelligent systems and bringing them into complete applications. My interests span machine learning, information retrieval, language-model-powered tools, and full-stack engineering — connecting the intelligence behind a product with the experience in front of it.
+I'm an **AI/ML-focused engineer** interested in building useful intelligent systems and bringing them into complete applications. My work and learning span machine learning, information retrieval, language-model-powered tools, and full-stack engineering.
 
 <table>
 <tr>
 <td width="33%" align="center">
-<h3>AI & MACHINE LEARNING</h3>
-Embeddings · Retrieval · Ranking · LLM applications
+**[ AI / ML ]**
+
+Embeddings<br/>Retrieval<br/>Ranking<br/>LLM applications
 </td>
 <td width="33%" align="center">
-<h3>FULL-STACK</h3>
-React · Node.js · Express · MongoDB
+**[ FULL-STACK ]**
+
+React<br/>Node.js<br/>Express<br/>MongoDB
 </td>
 <td width="33%" align="center">
-<h3>CORE SKILLS</h3>
-Python · JavaScript · DSA
+**[ FOUNDATIONS ]**
+
+Python<br/>JavaScript<br/>Data structures<br/>Algorithms
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A120D,50:315B40,100:0A120D&height=2&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:00D94F,100:020604&height=2&section=header" width="100%" alt="" />
 </div>
 
-## SELECTED WORK
+## `02 // PROJECTS`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <div align="center">
-<img src="https://img.shields.io/badge/01-0C1A12?style=for-the-badge&labelColor=315B40&color=0C1A12" alt="Project 01" />
+<img src="https://img.shields.io/badge/PROJECT_01-06140A?style=for-the-badge&labelColor=00A83B&color=06140A" alt="Project 01" />
 
 ### SCHOLARNOVA
 
@@ -58,7 +65,7 @@ An AI research assistant for academic PDFs. Combines dense vector retrieval, BM2
 </td>
 <td width="50%" valign="top">
 <div align="center">
-<img src="https://img.shields.io/badge/02-0C1A12?style=for-the-badge&labelColor=315B40&color=0C1A12" alt="Project 02" />
+<img src="https://img.shields.io/badge/PROJECT_02-06140A?style=for-the-badge&labelColor=00A83B&color=06140A" alt="Project 02" />
 
 ### CLOUDPULSE
 
@@ -72,53 +79,58 @@ A full-stack application for service health monitoring and incident management, 
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A120D,50:315B40,100:0A120D&height=2&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:00D94F,100:020604&height=2&section=header" width="100%" alt="" />
 </div>
 
-## TECHNOLOGIES
+## `03 // TECH STACK`
 
 <div align="center">
 
-### ARTIFICIAL INTELLIGENCE & DATA
+**AI / ML & DATA**
 
-![Python](https://img.shields.io/badge/Python-101B14?style=for-the-badge&logo=python&logoColor=D9E9DC)
-![FAISS](https://img.shields.io/badge/FAISS-101B14?style=for-the-badge&logoColor=D9E9DC)
-![BM25](https://img.shields.io/badge/BM25-101B14?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-101B14?style=for-the-badge)
-![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-101B14?style=for-the-badge)
-![PyMuPDF](https://img.shields.io/badge/PyMuPDF-101B14?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-06140A?style=for-the-badge&logo=python&logoColor=39FF78)
+![FAISS](https://img.shields.io/badge/FAISS-06140A?style=for-the-badge&logoColor=39FF78)
+![BM25](https://img.shields.io/badge/BM25-06140A?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-06140A?style=for-the-badge)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-06140A?style=for-the-badge)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-06140A?style=for-the-badge)
 
-### FULL-STACK ENGINEERING
+**FULL-STACK DEVELOPMENT**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-101B14?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-101B14?style=for-the-badge&logo=react&logoColor=9ED8E8)
-![Node.js](https://img.shields.io/badge/Node.js-101B14?style=for-the-badge&logo=nodedotjs&logoColor=A9D5B1)
-![Express](https://img.shields.io/badge/Express-101B14?style=for-the-badge&logo=express&logoColor=E8EEE9)
-![FastAPI](https://img.shields.io/badge/FastAPI-101B14?style=for-the-badge&logo=fastapi&logoColor=8ED5C4)
-![MongoDB](https://img.shields.io/badge/MongoDB-101B14?style=for-the-badge&logo=mongodb&logoColor=A9D5B1)
-![HTML5](https://img.shields.io/badge/HTML5-101B14?style=for-the-badge&logo=html5&logoColor=E6A18C)
-![CSS3](https://img.shields.io/badge/CSS3-101B14?style=for-the-badge&logo=css3&logoColor=9EC4E8)
-![Vite](https://img.shields.io/badge/Vite-101B14?style=for-the-badge&logo=vite&logoColor=C4B4F2)
+![JavaScript](https://img.shields.io/badge/JavaScript-06140A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-06140A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-06140A?style=for-the-badge&logo=nodedotjs&logoColor=39FF78)
+![Express](https://img.shields.io/badge/Express-06140A?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-06140A?style=for-the-badge&logo=fastapi&logoColor=39FFB5)
+![MongoDB](https://img.shields.io/badge/MongoDB-06140A?style=for-the-badge&logo=mongodb&logoColor=39FF78)
+![HTML5](https://img.shields.io/badge/HTML5-06140A?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-06140A?style=for-the-badge&logo=css3&logoColor=1572B6)
+![Vite](https://img.shields.io/badge/Vite-06140A?style=for-the-badge&logo=vite&logoColor=B7A4FF)
 
-### DEVELOPMENT TOOLS
+**TOOLS**
 
-![Git](https://img.shields.io/badge/Git-101B14?style=for-the-badge&logo=git&logoColor=E6A18C)
-![GitHub](https://img.shields.io/badge/GitHub-101B14?style=for-the-badge&logo=github&logoColor=E8EEE9)
+![Git](https://img.shields.io/badge/Git-06140A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-06140A?style=for-the-badge&logo=github&logoColor=39FF78)
 
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A120D,50:315B40,100:0A120D&height=2&section=header" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:00D94F,100:020604&height=2&section=header" width="100%" alt="" />
 
-## GITHUB ACTIVITY
+## `04 // GITHUB ACTIVITY`
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SanchitBhatiaa&show_icons=true&hide_border=true&bg_color=080E0A&title_color=B6D8BF&text_color=DCE8DF&icon_color=79A987" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanchitBhatiaa&layout=compact&hide_border=true&bg_color=080E0A&title_color=B6D8BF&text_color=DCE8DF" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SanchitBhatiaa&show_icons=true&hide_border=true&bg_color=050B07&title_color=39FF78&text_color=C8E8D0&icon_color=39FF78" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanchitBhatiaa&layout=compact&hide_border=true&bg_color=050B07&title_color=39FF78&text_color=C8E8D0" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=SanchitBhatiaa&hide_border=true&background=080E0A&ring=79A987&fire=B6D8BF&currStreakLabel=DCE8DF&sideLabels=DCE8DF&dates=91A99A" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=SanchitBhatiaa&hide_border=true&background=050B07&ring=39FF78&fire=00D94F&currStreakLabel=C8E8D0&sideLabels=C8E8D0&dates=82A88D" alt="GitHub contribution streak" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020403,25:0B1710,65:315B40,100:718878&height=160&section=footer" width="100%" alt="" />
+```text
+[ SESSION STATUS: ACTIVE ]
+[ NEXT OBJECTIVE: BUILD SOMETHING MEANINGFUL ]
+```
 
-<sub>Thanks for stopping by. More is being built.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020604,30:07140C,65:00A83B,100:020604&height=150&section=footer" width="100%" alt="" />
+
+<sub>Thanks for visiting my profile.</sub>
 
 </div>
