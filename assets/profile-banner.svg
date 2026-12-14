@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="jelly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061b12"/>
+      <stop offset=".38" stop-color="#00a85a"/>
+      <stop offset=".72" stop-color="#073d28"/>
+      <stop offset="1" stop-color="#020806"/>
+    </linearGradient>
+    <radialGradient id="shine" cx="35%" cy="24%" r="72%">
+      <stop offset="0" stop-color="#9cffc5" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#16e58a" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#00a85a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" fill="#000000"/>
+  <path d="M470 66 C515 29 575 49 625 47 C690 45 745 77 752 126 C759 174 718 229 658 246 C600 263 522 242 489 207 C456 173 425 105 470 66Z" fill="#00e68a" opacity=".25" filter="url(#glow)"/>
+  <path d="M470 66 C515 29 575 49 625 47 C690 45 745 77 752 126 C759 174 718 229 658 246 C600 263 522 242 489 207 C456 173 425 105 470 66Z" fill="url(#jelly)" stroke="#27ff9b" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M470 66 C515 29 575 49 625 47 C690 45 745 77 752 126 C759 174 718 229 658 246 C600 263 522 242 489 207 C456 173 425 105 470 66Z" fill="url(#shine)"/>
+  <text x="600" y="150" text-anchor="middle" fill="#d8ffe8" font-family="Consolas, 'Courier New', monospace" font-size="64" font-weight="800" letter-spacing="3">SANCHIT BHATIA</text>
+  <text x="600" y="195" text-anchor="middle" fill="#65ffab" font-family="Consolas, 'Courier New', monospace" font-size="19" font-weight="600" letter-spacing="2">AI / ML ENGINEER  |  FULL-STACK DEVELOPER</text>
+  <path d="M310 232 H890" stroke="#00e879" stroke-opacity=".5" stroke-width="1"/>
+  <text x="600" y="266" text-anchor="middle" fill="#76a88b" font-family="Consolas, 'Courier New', monospace" font-size="12" letter-spacing="4">SYSTEM ONLINE // BUILD • LEARN • ITERATE</text>
+</svg>
