@@ -1,55 +1,56 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,55:3B0808,100:B5121B&height=210&section=header&text=SANCHIT%20BHATIA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20THE%20NEXT%20THING&descAlignY=60&descSize=14" width="100%" alt="Sanchit Bhatia — developer profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,45:10251D,75:315B45,100:BFC9C2&height=230&section=header&text=SANCHIT%20BHATIA&fontSize=48&fontColor=E8F0EB&fontAlignY=37&desc=INTELLIGENCE%20IS%20BUILT%2C%20NOT%20INHERITED&descAlignY=59&descSize=13&animation=fadeIn" width="100%" alt="Sanchit Bhatia profile banner" />
 
-### FULL-STACK DEVELOPER · MERN · PYTHON · APPLIED AI
+# AI / ML ENGINEER × FULL-STACK DEVELOPER
 
-*Curiosity is the origin story. Building is the superpower.*
+**Building intelligent systems. Engineering the products around them.**
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sanchitbhatiaa.github.io/)
-[![GitHub](https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SanchitBhatiaa)
+A little mystery. A lot of engineering. An emerald-and-steel mindset.
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-101713?style=for-the-badge&logo=googlechrome&logoColor=C4D8CB)](https://sanchitbhatiaa.github.io/)
+[![GitHub](https://img.shields.io/badge/GITHUB-101713?style=for-the-badge&logo=github&logoColor=C4D8CB)](https://github.com/SanchitBhatiaa)
 
 </div>
 
 ---
 
-## ◈ THE ORIGIN
+## THE MINDSET
 
-I'm a developer who enjoys turning challenging ideas into useful software. My work sits at the intersection of **full-stack engineering**, **AI-powered search**, and continuous learning.
+I'm an **AI/ML-focused engineer** interested in making machine intelligence useful beyond the demo. I work across intelligent retrieval, language-model-powered applications, and full-stack product development — from the underlying logic to the interface people use.
 
-- Building web applications with the **MERN stack**
-- Exploring **RAG, information retrieval, and applied machine learning**
-- Strengthening my foundations in **data structures and algorithms**
-- Focused on writing software that is useful, understandable, and reliable
+- **AI & Machine Learning** — retrieval systems, embeddings, ranking, and LLM-powered applications
+- **Full-Stack Engineering** — building complete applications with React, Node.js, Express, and MongoDB
+- **Problem Solving** — strengthening fundamentals in Python, data structures, and algorithms
 
 ---
 
-## ◈ THE PROJECTS
+## BUILT IN THE LAB
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01 / SCHOLARNOVA</h3>
+### 01 — SCHOLARNOVA
 
-**<a href="https://github.com/SanchitBhatiaa/Academic-Paper-RAG-Assistant">Academic Paper Intelligence Platform ↗</a>**
+**[Academic Paper Intelligence Platform ↗](https://github.com/SanchitBhatiaa/Academic-Paper-RAG-Assistant)**
 
-A research assistant for academic PDFs. Combines dense retrieval, BM25, hybrid ranking, and cross-encoder reranking to deliver answers grounded in source passages and page-level citations.
+An AI research assistant for academic PDFs. It combines dense vector retrieval with BM25, hybrid ranking, and cross-encoder reranking to find relevant research and generate answers grounded in source passages and page-level citations.
 
-**STACK**
+**CORE TECHNOLOGIES**
 
-<code>Python</code> <code>FastAPI</code> <code>FAISS</code> <code>BM25</code> <code>Sentence Transformers</code>
+<code>Python</code> <code>FastAPI</code> <code>FAISS</code> <code>BM25</code> <code>Sentence Transformers</code> <code>PyMuPDF</code>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>02 / CLOUDPULSE</h3>
+### 02 — CLOUDPULSE
 
-**<a href="https://github.com/SanchitBhatiaa/CloudPulse">Incident & Service Status Tracker ↗</a>**
+**[Incident & Service Status Tracker ↗](https://github.com/SanchitBhatiaa/CloudPulse)**
 
-A MERN application for monitoring service health, managing incident lifecycles, tracking incident timelines, and analysing reliability metrics such as SLA uptime and MTTR.
+A full-stack monitoring application for service health and incident management. Includes service status tracking, incident lifecycles and timelines, plus reliability analytics such as SLA uptime and MTTR.
 
-**STACK**
+**CORE TECHNOLOGIES**
 
 <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Mongoose</code>
 
@@ -59,36 +60,35 @@ A MERN application for monitoring service health, managing incident lifecycles, 
 
 ---
 
-## ◈ THE TOOLKIT
+## THE ARMOURY
 
 <div align="center">
 
-**LANGUAGES**
+**AI / ML · DATA & RETRIEVAL**
 
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-171717?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-111815?style=flat-square&logo=python&logoColor=B7D8C2)
+![FAISS](https://img.shields.io/badge/FAISS-111815?style=flat-square&logoColor=B7D8C2)
+![BM25](https://img.shields.io/badge/BM25-111815?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-111815?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-111815?style=flat-square)
+![PyMuPDF](https://img.shields.io/badge/PyMuPDF-111815?style=flat-square)
 
-**FRONTEND & BACKEND**
+**FULL-STACK DEVELOPMENT**
 
-![React](https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-171717?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-171717?style=flat-square&logo=css3&logoColor=1572B6)
-![Vite](https://img.shields.io/badge/Vite-171717?style=flat-square&logo=vite&logoColor=646CFF)
-![Node.js](https://img.shields.io/badge/Node.js-171717?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![Express](https://img.shields.io/badge/Express-171717?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-171717?style=flat-square&logo=fastapi&logoColor=009688)
-![MongoDB](https://img.shields.io/badge/MongoDB-171717?style=flat-square&logo=mongodb&logoColor=47A248)
+![JavaScript](https://img.shields.io/badge/JavaScript-111815?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![React](https://img.shields.io/badge/React-111815?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-111815?style=flat-square&logo=nodedotjs&logoColor=8CCF9B)
+![Express](https://img.shields.io/badge/Express-111815?style=flat-square&logo=express&logoColor=E8F0EB)
+![FastAPI](https://img.shields.io/badge/FastAPI-111815?style=flat-square&logo=fastapi&logoColor=83D6C4)
+![MongoDB](https://img.shields.io/badge/MongoDB-111815?style=flat-square&logo=mongodb&logoColor=8CCF9B)
+![HTML5](https://img.shields.io/badge/HTML5-111815?style=flat-square&logo=html5&logoColor=E58A70)
+![CSS3](https://img.shields.io/badge/CSS3-111815?style=flat-square&logo=css3&logoColor=82B8E8)
+![Vite](https://img.shields.io/badge/Vite-111815?style=flat-square&logo=vite&logoColor=B7A4FF)
 
-**AI & INFORMATION RETRIEVAL**
+**DEVELOPER TOOLS**
 
-![FAISS](https://img.shields.io/badge/FAISS-171717?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/BM25%20%7C%20RAG-171717?style=flat-square)
-![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-171717?style=flat-square)
-
-**TOOLS**
-
-![Git](https://img.shields.io/badge/Git-171717?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-111815?style=flat-square&logo=git&logoColor=E58A70)
+![GitHub](https://img.shields.io/badge/GitHub-111815?style=flat-square&logo=github&logoColor=E8F0EB)
 
 </div>
 
@@ -96,10 +96,10 @@ A MERN application for monitoring service health, managing incident lifecycles, 
 
 <div align="center">
 
-### THE NEXT CHAPTER IS UNDER CONSTRUCTION.
+### LATVERIA-LEVEL AMBITION. ENGINEER’S DISCIPLINE.
 
-*Learn relentlessly. Build boldly. Make it matter.*
+*The future doesn’t build itself. I intend to build my part.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090909,55:3B0808,100:B5121B&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,45:10251D,75:315B45,100:BFC9C2&height=115&section=footer" width="100%" alt="" />
 
 </div>
