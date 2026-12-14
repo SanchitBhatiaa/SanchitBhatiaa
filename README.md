@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020604,25:07140C,55:0B2A16,80:00A83B,100:020604&height=280&section=header&text=SANCHIT%20BHATIA&fontSize=58&fontColor=9CFFB2&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descAlignY=63&descSize=15&fontFamily=Fira%20Code&animation=fadeIn" width="100%" alt="Sanchit Bhatia hacker-style profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=280&section=header&text=SANCHIT%20BHATIA&fontSize=64&fontColor=39FF78&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER%20%20%7C%20%20FULL-STACK%20DEVELOPER&descAlignY=63&descSize=15&fontFamily=Fira%20Code&animation=fadeIn" width="100%" alt="Sanchit Bhatia hacker-style profile banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2400&pause=700&color=39FF78&center=true&vCenter=true&width=780&lines=%3E+INITIALIZING+DEVELOPER+PROFILE...;%3E+AI%2FML+SYSTEMS+%7C+FULL-STACK+APPLICATIONS;%3E+BUILD.+LEARN.+ITERATE._" alt="Terminal-style animated introduction" />
 
